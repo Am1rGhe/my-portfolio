@@ -212,6 +212,11 @@
   "experience": {
     "title": "Experience",
     "items": {
+      "brp": {
+        "year": "September 2026 — December 2026",
+        "title": "Software Engineer Intern — BRP",
+        "description": "Worked on the CRM team, building and improving features on internal and dealer-facing Salesforce applications. Contributed bug fixes, process automation, data quality improvements, and reporting dashboards. Used Apex, LWC, JavaScript, and Git, with code reviews on every change."
+      },
       "galeries": {
         "year": "May 2026 — Present",
         "title": "Software Engineer Intern — Galeries L'Original (Next.js)",
