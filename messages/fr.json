@@ -212,6 +212,11 @@
   "experience": {
     "title": "Expérience",
     "items": {
+      "brp": {
+        "year": "Septembre 2026 — Décembre 2026",
+        "title": "Stagiaire ingénieur logiciel — BRP",
+        "description": "Travail au sein de l'équipe CRM, sur le développement et l'amélioration de fonctionnalités d'applications Salesforce internes et destinées aux concessionnaires. Contribution aux corrections de bugs, à l'automatisation de processus, à l'amélioration de la qualité des données et aux tableaux de bord de reporting. Utilisation d'Apex, LWC, JavaScript et Git, avec une revue de code sur chaque changement."
+      },
       "galeries": {
         "year": "Mai 2026 — Présent",
         "title": "Stagiaire ingénieur logiciel — Galeries L'Original (Next.js)",
