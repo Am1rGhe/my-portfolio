@@ -26,15 +26,47 @@
           "style": "accent"
         },
         {
-          "text": ". Je construis actuellement des ",
+          "text": ". Plus récemment chez ",
           "style": "normal"
         },
         {
-          "text": "applications de niveau production",
+          "text": "BRP",
+          "style": "accent"
+        },
+        {
+          "text": ", j'ai travaillé au sein de l'",
+          "style": "normal"
+        },
+        {
+          "text": "équipe CRM",
           "style": "strong"
         },
         {
-          "text": " utilisées par de vrais clients. Chez ",
+          "text": " pour développer et améliorer des fonctionnalités d'applications ",
+          "style": "normal"
+        },
+        {
+          "text": "Salesforce",
+          "style": "accent"
+        },
+        {
+          "text": " internes et destinées aux concessionnaires — corrections de bugs, automatisation de processus, qualité des données et tableaux de bord de reporting avec ",
+          "style": "normal"
+        },
+        {
+          "text": "Apex",
+          "style": "accent"
+        },
+        {
+          "text": ", ",
+          "style": "normal"
+        },
+        {
+          "text": "LWC",
+          "style": "accent"
+        },
+        {
+          "text": ", JavaScript et Git. Auparavant chez ",
           "style": "normal"
         },
         {
@@ -42,23 +74,7 @@
           "style": "accent"
         },
         {
-          "text": ", je livre des fonctionnalités pour deux plateformes en ligne — un produit d'art sur mesure et une marketplace desservant les galeries du ",
-          "style": "normal"
-        },
-        {
-          "text": "Vieux-Port",
-          "style": "strong"
-        },
-        {
-          "text": " et du ",
-          "style": "normal"
-        },
-        {
-          "text": "Plateau",
-          "style": "strong"
-        },
-        {
-          "text": " à Montréal — en travaillant avec ",
+          "text": ", j'ai livré des fonctionnalités pour deux plateformes en ligne au service de la communauté artistique de Montréal avec ",
           "style": "normal"
         },
         {
@@ -66,7 +82,7 @@
           "style": "accent"
         },
         {
-          "text": ", des flux de données côté serveur et des intégrations typées en TypeScript.",
+          "text": ", TypeScript et des intégrations côté serveur.",
           "style": "normal"
         }
       ],
@@ -218,7 +234,7 @@
         "description": "Travail au sein de l'équipe CRM, sur le développement et l'amélioration de fonctionnalités d'applications Salesforce internes et destinées aux concessionnaires. Contribution aux corrections de bugs, à l'automatisation de processus, à l'amélioration de la qualité des données et aux tableaux de bord de reporting. Utilisation d'Apex, LWC, JavaScript et Git, avec une revue de code sur chaque changement."
       },
       "galeries": {
-        "year": "Mai 2026 — Présent",
+        "year": "Mai 2026 — Août 2026",
         "title": "Stagiaire ingénieur logiciel — Galeries L'Original (Next.js)",
         "description": "Contribution à deux plateformes en production au service de la communauté artistique de Montréal : un produit d'art sur mesure (artur.art) avec aperçus en direct et personnalisation, et une marketplace phare (loriginal.org) couvrant la découverte d'artistes, les murales et les originaux. Travail sur Next.js App Router, TypeScript et intégrations côté serveur — livraison d'améliorations UI, résolution de bugs bloquant de vrais utilisateurs, et maintien d'une expérience bilingue FR/EN optimisée pour la performance, l'accessibilité et le SEO."
       },
