@@ -14,7 +14,7 @@
           "style": "normal"
         },
         {
-          "text": "ingénieur logiciel",
+          "text": "développeur logiciel",
           "style": "strong"
         },
         {
@@ -164,7 +164,7 @@
       ],
       [
         {
-          "text": "Au-delà du code, j'ai cofondé ",
+          "text": "Au-delà du code, j'ai fondé ",
           "style": "normal"
         },
         {
@@ -230,12 +230,12 @@
     "items": {
       "brp": {
         "year": "Septembre 2026 — Décembre 2026",
-        "title": "Stagiaire ingénieur logiciel — BRP",
+        "title": "Stagiaire en génie logiciel — BRP",
         "description": "Travail au sein de l'équipe CRM, sur le développement et l'amélioration de fonctionnalités d'applications Salesforce internes et destinées aux concessionnaires. Contribution aux corrections de bugs, à l'automatisation de processus, à l'amélioration de la qualité des données et aux tableaux de bord de reporting. Utilisation d'Apex, LWC, JavaScript et Git, avec une revue de code sur chaque changement."
       },
       "galeries": {
         "year": "Mai 2026 — Août 2026",
-        "title": "Stagiaire ingénieur logiciel — Galeries L'Original (Next.js)",
+        "title": "Stagiaire en génie logiciel — Galeries L'Original (Next.js)",
         "description": "Contribution à deux plateformes en production au service de la communauté artistique de Montréal : un produit d'art sur mesure (artur.art) avec aperçus en direct et personnalisation, et une marketplace phare (loriginal.org) couvrant la découverte d'artistes, les murales et les originaux. Travail sur Next.js App Router, TypeScript et intégrations côté serveur — livraison d'améliorations UI, résolution de bugs bloquant de vrais utilisateurs, et maintien d'une expérience bilingue FR/EN optimisée pour la performance, l'accessibilité et le SEO."
       },
       "confoo": {
@@ -245,7 +245,7 @@
       },
       "dave": {
         "year": "Janvier 2026 — Avril 2026",
-        "title": "Ingénieur logiciel freelance — Plateforme e-commerce pour M. Dave",
+        "title": "Développeur logiciel freelance — Plateforme e-commerce pour M. Dave",
         "description": "Conception et réalisation d'une plateforme e-commerce de mode entièrement sur mesure pour un client indépendant. Gestion solo du cycle de vie complet du projet — du recueil des besoins et du design UI à la logique backend, l'intégration de la base de données et le déploiement. Livraison d'un site en production avec de vrais clients payants, construit avec Next.js, Tailwind CSS et Supabase."
       },
       "database-instructor": {
